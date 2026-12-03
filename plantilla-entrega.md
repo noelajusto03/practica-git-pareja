@@ -4,11 +4,11 @@
 
 ## Pareja y repositorio
 
-- Integrante A:
-- Usuario de GitHub de A:
-- Integrante B:
-- Usuario de GitHub de B:
-- Repositorio compartido:
+- Integrante A: Noela Pereira Justo
+- Usuario de GitHub de A: noelajusto03
+- Integrante B: Lunna Mendonça Miranda
+- Usuario de GitHub de B: lunna615
+- Repositorio compartido: practica-git-pareja
 
 ## Pull requests
 
