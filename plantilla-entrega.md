@@ -35,6 +35,7 @@ Explicación:
 ### 2. Conflicto de color antes de resolver
 
 ![Marcas del conflicto y estado](evidencias/02-conflicto-color.png)
+![Marcas del conflicto y estado](evidencias/002-conflicto-color.png)
 
 Explicación:
 
