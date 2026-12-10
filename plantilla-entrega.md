@@ -14,9 +14,9 @@
 
 | Propuesta | Enlace | Autoría | Revisión | Resultado |
 | --- | --- | --- | --- | --- |
-| Saludo B (primera en integrarse) | https://github.com/noelajusto03/practica-git-pareja/pull/3 | B | A | | 
-| Saludo A y resolución | https://github.com/noelajusto03/practica-git-pareja/pull/2 | A | B | |
-| Mejora propia del reto final | https://github.com/noelajusto03/practica-git-pareja/pull/4 | B | A | |
+| Saludo B (primera en integrarse) | https://github.com/noelajusto03/practica-git-pareja/pull/3 | B | A | Aprobada e integrada en main (sin conflictos) | 
+| Saludo A y resolución | https://github.com/noelajusto03/practica-git-pareja/pull/2 | A | B | Conflicto resuelto en script.js, revisada, aprobada e integrada en main |
+| Mejora propia del reto final | https://github.com/noelajusto03/practica-git-pareja/pull/4 | B | A | Revisada, aprobada e integrada en main |
 
 El enlace a la PR de esta documentación se entregará también en el aula virtual.
 
