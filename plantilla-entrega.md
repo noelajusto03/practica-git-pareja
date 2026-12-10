@@ -14,7 +14,7 @@
 
 | Propuesta | Enlace | Autoría | Revisión | Resultado |
 | --- | --- | --- | --- | --- |
-| Saludo B (primera en integrarse) | | B | A | |
+| Saludo B (primera en integrarse) | https://github.com/noelajusto03/practica-git-pareja/pull/4 | B | A | | 
 | Saludo A y resolución | | A | B | |
 | Mejora propia del reto final | | B | A | |
 
