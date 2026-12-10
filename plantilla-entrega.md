@@ -37,13 +37,13 @@ Explicación:
 ![Marcas del conflicto y estado](evidencias/02-conflicto-color.png)
 ![Marcas del conflicto y estado](evidencias/002-conflicto-color.png)
 
-Explicación:
+Explicación: Ambas editamos --color-principal en style.css (#E69DFB vs. #c82a54). Al integrar origin/main, Git detuvo el merge y añadió las marcas de conflicto (<<<<<<<, =======, >>>>>>>), demostrando el bloqueo por edición concurrente en la misma línea.
 
 ### 3. Integración de las ramas del nivel 2
 
 ![Gráfico de ramas](evidencias/03-grafico-ramas.png)
 
-Explicación:
+Explicación: A integró la rama mejora/movil en main con --no-ff, subió los cambios y sincronizó el remoto con git pull y git fetch, verificando las ramas creadas con git branch -a.
 
 ### 4. Conflicto de la PR de A y revisión de la resolución
 
@@ -53,7 +53,7 @@ Explicación:
 
 Enlace al comentario o revisión:
 
-Explicación:
+Explicación: Al integrarse antes el saludo de B, A sincronizó main en propuesta/saludo-a, resolvió el conflicto en script.js acordando un texto común, verificó con git diff --check y subió el commit (446dd48) para que B lo revisara antes de aprobar la PR.
 
 ### 5. Resultado final y sincronización
 
@@ -65,7 +65,7 @@ Incluid también una captura de cada terminal con `git status` y `git rev-parse 
 
 ![Comprobación de B](evidencias/08-estado-b.png)
 
-Explicación:
+Explicación: Se muestra la web final tras integrar la PR #4 del reto final (7d9c358) junto con el estado limpio del repositorio y el commit HEAD sincronizado con origin/main en ambas terminales. (Recordad actualizar 07-estado-a.png en main para que muestre el mismo hash 7d9c358 que B).
 
 ## Respuestas razonadas
 
@@ -73,25 +73,25 @@ Explicación:
 
 ¿Por qué se rechazó el push de A si no habíais editado el mismo archivo? ¿Qué hicieron `fetch`, `merge` y `push`? ¿Qué permitió observar `log`?
 
-- Redacta:
-- Revisa:
-- Respuesta:
+- Redacta: Integrante A (Noela Pereira Justo)
+- Revisa: Integrante B (Lunna Mendonça Miranda)
+- Respuesta: Se rechazó porque origin/main tenía commits nuevos de B que A aún no tenía en local, y Git evita sobrescribir el historial remoto. git fetch descargó esos cambios sin alterar los archivos; git merge los unió automáticamente al editarse archivos distintos; y git push subió el resultado. git log permitió ver la bifurcación entre ambas ramas y comprobar que convergían tras el merge.
 
 ### Pregunta 2. Conflicto de contenido
 
 ¿En qué se diferencia este caso del anterior? ¿En qué momento apareció el conflicto: al hacer push o al integrar? ¿Qué papel tuvieron `add` y `commit` al resolverlo?
 
-- Redacta:
-- Revisa:
-- Respuesta:
+- Redacta: Integrante B (Lunna Mendonça Miranda)
+- Revisa: Integrante A (Noela Pereira Justo)
+- Respuesta: Se diferencia en que aquí ambas modificamos exactamente la misma línea en style.css. El conflicto surgió al intentar integrar (merge), no al hacer push. Tras editar el archivo manualmente, git add lo marcó como resuelto en staging y git commit cerró la fusión registrando la versión definitiva.
 
 ### Pregunta 3. Trabajo en ramas
 
 ¿Por qué subir una rama no cambió `main`? ¿A qué rama afectó cada merge? ¿Para qué sincronizó A su `main` antes de integrar el pie?
 
-- Redacta:
-- Revisa:
-- Respuesta:
+- Redacta:Integrante A (Noela Pereira Justo)
+- Revisa: Integrante B (Lunna Mendonça Miranda)
+- Respuesta: Subir una rama crea un puntero independiente en el remoto sin afectar a main. Cada merge modificó únicamente la rama activa en ese momento (main). A sincronizó main con origin/main antes de integrar el pie para incorporar primero los cambios de la mejora móvil ya subidos al remoto y evitar divergencias.
 
 ### Pregunta 4. Pull requests y revisión
 
