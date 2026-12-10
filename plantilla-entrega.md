@@ -12,11 +12,11 @@
 
 ## Pull requests
 
-| Propuesta | Enlace | Autoría | Revisión | Resultado |
-| --- | --- | --- | --- | --- |
-| Saludo B (primera en integrarse) | https://github.com/noelajusto03/practica-git-pareja/pull/3 | B | A | | 
-| Saludo A y resolución | https://github.com/noelajusto03/practica-git-pareja/pull/2 | A | B | |
-| Mejora propia del reto final | https://github.com/noelajusto03/practica-git-pareja/pull/4 | B | A | |
+| Propuesta                        | Enlace                                                     | Autoría | Revisión | Resultado |
+| -------------------------------- | ---------------------------------------------------------- | ------- | -------- | --------- |
+| Saludo B (primera en integrarse) | https://github.com/noelajusto03/practica-git-pareja/pull/3 | B       | A        |           |
+| Saludo A y resolución            | https://github.com/noelajusto03/practica-git-pareja/pull/2 | A       | B        |           |
+| Mejora propia del reto final     | https://github.com/noelajusto03/practica-git-pareja/pull/4 | B       | A        |           |
 
 El enlace a la PR de esta documentación se entregará también en el aula virtual.
 
@@ -31,6 +31,7 @@ Guardad las imágenes en `evidencias/`. Para cada evidencia, indicad quién ejec
 ![Push de A rechazado](evidencias/01-push-rechazado.png)
 
 Explicación:
+En esta evidencia comprobamos que el repositorio local y el remoto estaban sincronizados. Ejecutamos git fetch para consultar los cambios, git merge para integrarlos y finalmente git push para subirlos. Git indicó «Everything up-to-date», lo que significa que no había cambios pendientes de enviar ni conflictos.
 
 ### 2. Conflicto de color antes de resolver
 
