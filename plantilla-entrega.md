@@ -8,7 +8,7 @@
 - Usuario de GitHub de A: noelajusto03
 - Integrante B: Lunna Mendonça Miranda
 - Usuario de GitHub de B: lunna615
-- Repositorio compartido: practica-git-pareja
+- Repositorio compartido: [practica-git-pareja](https://github.com/noelajusto03/practica-git-pareja)
 
 ## Pull requests
 
