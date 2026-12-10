@@ -116,9 +116,17 @@ Comparad el trabajo directo en `main`, las ramas con merge local y las PR. ¿Qu�
 
 Un error o dificultad real, cómo lo investigué y qué haría para colaborar mejor. Si no hubo errores adicionales, una duda y cómo la resolví:
 
+Durante la práctica tuve dificultades al resolver algunos conflictos de GIT, especialmente al integrar cambios de diferentes ramas. Al principio me costó entender qué versión debía conservar, pero comparando los cambios y utilizando las opciones de resolución de VS Code conseguí solucionarlo.
+
+He aprendido que es importante revisar los cambios antes de integrarlos y comunicarse con la otra persona para evitar errores.
+
 ### Integrante B
 
 Un error o dificultad real, cómo lo investigué y qué haría para colaborar mejor. Si no hubo errores adicionales, una duda y cómo la resolví:
+
+Una de las dificultades fue comprender cómo funcionaban las Pull Requests y la integración de cambios entre ramas. Investigando y practicando conseguimos entender mejor el proceso y resolver los problemas que fueron apareciendo.
+
+Para colaborar mejor, sería conveniente revisar los cambios de forma conjunta antes de aceptar las Pull Requests y mantener una buena comunicación durante todo el trabajo.
 
 ## Comprobación de la pareja
 
