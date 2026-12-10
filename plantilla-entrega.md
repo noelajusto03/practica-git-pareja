@@ -97,17 +97,17 @@ Explicación: Se muestra la web final tras integrar la PR #4 del reto final (7d9
 
 ¿Qué diferencia hay entre hacer push de una rama, abrir una PR, aprobarla e integrarla? ¿Por qué fue necesario probar y revisar el resultado de la resolución antes de integrar la PR de A?
 
-- Redacta:
-- Revisa:
-- Respuesta:
+- Redacta: Integrante B (Lunna Mendonça Miranda)
+- Revisa: Integrante A (Noela Pereira Justo)
+- Respuesta: Hacer push publica commits; abrir una PR solicita revisión antes de tocar main; aprobarla valida el código; e integrarla aplica los cambios a main. Fue necesario revisar y probar la PR de A tras resolver el conflicto en script.js para asegurar que no quedaban marcas de error y que el botón seguía funcionando en el navegador.
 
 ### Pregunta 5. Comparar formas de colaborar
 
 Comparad el trabajo directo en `main`, las ramas con merge local y las PR. ¿Qué errores ayuda a detectar cada forma de trabajo? ¿Cuál elegiríais para un proyecto con más personas y por qué?
 
-- Redacta:
-- Revisa:
-- Respuesta:
+- Redacta: Integrante A (Noela Pereira Justo)
+- Revisa: Integrante B (Lunna Mendonça Miranda)
+- Respuesta: Trabajar directo en main es rápido pero arriesgado al no tener filtros. Las ramas locales aíslan cambios y detectan conflictos antes de unir, pero sin revisión ajena. Las PR añaden revisión por pares y control de calidad. Para un equipo grande elegiríamos ramas con Pull Requests para proteger main, evitar fallos en producción y documentar cada aprobación.
 
 ## Reflexiones individuales
 
@@ -121,9 +121,9 @@ Un error o dificultad real, cómo lo investigué y qué haría para colaborar me
 
 ## Comprobación de la pareja
 
-- [ ] Hemos comprobado que todos los enlaces y las imágenes funcionan en GitHub.
-- [ ] No hay tokens, contraseñas ni datos personales innecesarios en las capturas.
-- [ ] Se ven aportaciones y revisión de ambas personas.
-- [ ] B ha resuelto el conflicto de color y A el del saludo; la pareja ha revisado el resultado.
-- [ ] La PR del reto final está integrada y contiene descripción, prueba y revisión concreta.
-- [ ] Hemos probado la web final.
+- [x] Hemos comprobado que todos los enlaces y las imágenes funcionan en GitHub.
+- [x] No hay tokens, contraseñas ni datos personales innecesarios en las capturas.
+- [x] Se ven aportaciones y revisión de ambas personas.
+- [x] B ha resuelto el conflicto de color y A el del saludo; la pareja ha revisado el resultado.
+- [x] La PR del reto final está integrada y contiene descripción, prueba y revisión concreta.
+- [x] Hemos probado la web final.
